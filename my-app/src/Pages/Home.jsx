@@ -19,6 +19,7 @@ function Home() {
             Find Your <span>Dream Car</span>
           </h1>
           <p>أفخم السيارات العالمية بمكان واحد</p>
+          <a href="/home">go</a>
           <a href="#brands" className="hero-btn">
             Explore Brands
           </a>
@@ -53,5 +54,7 @@ function Home() {
     </div>
   );
 }
+
+
 
 export default Home;
