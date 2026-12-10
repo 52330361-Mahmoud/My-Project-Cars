@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import BMW from "../assets/Bmw.webp";
-import Mercedes from "../assets/Mercedes.webp";
+import Mercedes from "../assets/mercedes.webp";
 import Audi from "../assets/Audi.jpg";
 import Ferrari from "../assets/Ferrari.jpg";
 import MyCar from '../assets/MyCar.jpg';
